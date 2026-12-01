@@ -33,4 +33,4 @@ and a graduate mentor in CU Boulder’s Directed Reading Program.
 ## Contact
 
 You can reach me at
-[mokh5691@colorado.edu](mailto:mokh5691@colorado.edu).
+[mohadeseh.khoshnevisan@colorado.edu](mailto:mohadeseh.khoshnevisan@colorado.edu).
